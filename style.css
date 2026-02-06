@@ -1,0 +1,85 @@
+body {
+    margin: 0%;
+    padding: 0%;
+}
+    
+
+.header {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    background-color: aquamarine;
+    margin: 0%;
+    padding: 0px;
+}
+.profile-pic {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+}
+.header-info {
+    margin: 30px;
+    font-weight: bold;
+    border-bottom: 2px solid black;
+    text-align: center;
+
+}
+.header-info h1 {
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    border-bottom: 2px solid black;
+    font-weight: bold;
+}
+.contact {
+    display: flex;
+}
+.About {
+    padding-top: 10px;
+    padding-left: 10px;
+    text-align: justify;
+
+}
+.About h2 {
+    padding-bottom: 10px;
+    border-bottom: 2px solid black;
+    font-size: 33px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+
+}
+.Education h2 {
+    font-family: 'Times New Roman', Times, serif;
+    border-bottom: 2px solid black;
+    font-size: 33px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+.Education {
+    padding-top: 10px;
+    padding-left: 10px;
+    text-align: justify;
+}
+.Skills h2 {
+    font-family: 'Times New Roman', Times, serif;
+    border-bottom: 2px solid black;
+    font-size: 33px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+.Skills {
+    padding-top: 10px;
+    padding-left: 10px;
+    text-align: justify;
+}
+.Languages h2 {
+    font-family: 'Times New Roman', Times, serif;
+    border-bottom: 2px solid black;
+    font-size: 33px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+.Languages {
+    padding-top: 10px;
+    padding-left: 10px;
+    text-align: justify;
+}
